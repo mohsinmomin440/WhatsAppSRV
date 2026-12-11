@@ -1,0 +1,21 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.jar binary
+*.zip binary
+
+# GitHub Linguist overrides so repository language stats show Java & JavaScript cleanly
+mvnw linguist-vendored
+mvnw.cmd linguist-vendored
+mvnwDebug linguist-vendored
+mvnwDebug.cmd linguist-vendored
+.mvn/** linguist-vendored
+bridge/package-lock.json linguist-generated=true
+docs/** linguist-documentation
+*.java linguist-detectable=true
+bridge/*.js linguist-detectable=true
